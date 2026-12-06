@@ -108,3 +108,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 /* Colores de redes sociales */
 .social a:nth-child(1) svg{fill:#1877f2}
 .social a:nth-child(2) svg{fill:#e1306c}
+/* Cabecera fija en todas las pantallas */
+#site-header{position:sticky;top:0;z-index:50}
+.header{position:relative;top:auto}
+/* Icono de WhatsApp en el pie */
+.wa-link svg{width:18px;height:18px;fill:#25d366;vertical-align:-3px;margin-right:4px}
+
+/* Espacio para que el botón flotante no tape el texto final */
+.copy{padding-bottom:96px}

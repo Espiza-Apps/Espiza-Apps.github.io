@@ -87,10 +87,8 @@ function buildFooter(){
         <li><a href="descargar.html">Descargar</a></li>
       </ul></div>
       <div><h4>Contacto</h4><ul>
-        <li>📞 ${CONFIG.telefonoVisible}</li>
         <li><a href="contacto.html">✉️ Formulario de contacto</a></li>
-        <li><a href="https://wa.me/${CONFIG.whatsapp}" target="_blank" rel="noopener">WhatsApp</a></li>
-      </ul></div>
+        <li><a class="wa-link" href="https://wa.me/${CONFIG.whatsapp}" target="_blank" rel="noopener">${ICON.wa} WhatsApp</a></li>      </ul></div>
     </div>
     <div class="copy">${CONFIG.nombre} ${new Date().getFullYear()} – Todos los derechos reservados.</div>
   </footer>
