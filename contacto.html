@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto | Espiza Aplicaciones</title>
+<meta name="description" content="Soporte y contacto de Espiza Aplicaciones por WhatsApp.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+<div class="wrap">
+  <div class="page-title"><h1>Contacto y soporte</h1></div>
+  <div class="prose" style="padding-bottom:10px">
+    <p>Escríbenos por WhatsApp o usa el formulario. Respondemos lo antes posible.</p>
+    <p><a class="btn" href="https://wa.me/51943173903" target="_blank" rel="noopener">Abrir WhatsApp</a></p>
+  </div>
+  <form class="form" id="contact-form" novalidate>
+    <h2>✉️ Envíanos un mensaje</h2>
+    <label for="nombre">Nombre completo *</label>
+    <input id="nombre" name="nombre" type="text" placeholder="Tu nombre y apellido" autocomplete="name" required>
+    <label for="correo">Correo electrónico *</label>
+    <input id="correo" name="correo" type="email" placeholder="tu@correo.com" autocomplete="email" required>
+    <label for="telefono">Teléfono</label>
+    <input id="telefono" name="telefono" type="tel" placeholder="+51 9XX XXX XXX" autocomplete="tel">
+    <label for="mensaje">Mensaje *</label>
+    <textarea id="mensaje" name="mensaje" placeholder="Escribe tu consulta aquí..." required></textarea>
+    <p class="err" id="form-error" role="alert"></p>
+    <button class="btn" type="submit">📨 Enviar mensaje por WhatsApp</button>
+  </form>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="js/main.js"></script>
+</body>
+</html>
