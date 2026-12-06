@@ -105,3 +105,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
   .btn.ghost{margin:10px 0 0}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* Colores de redes sociales */
+.social a:nth-child(1) svg{fill:#1877f2}
+.social a:nth-child(2) svg{fill:#e1306c}
