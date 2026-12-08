@@ -20,8 +20,8 @@ const PAGES = [
 const MORE = [
   ['nosotros.html','Nosotros'],
   ['contacto.html','Contacto'],
-  ['privacidad.html','Privacidad'],
-  ['terminos.html','Términos']
+  ['privacidad.html','Politica de Privacidad'],
+  ['terminos.html','Términos y condiciones']
 ];
 
 const current = location.pathname.split('/').pop() || 'index.html';
@@ -80,7 +80,7 @@ function buildFooter(){
       <div><h4>Nosotros</h4><ul>
         <li><a href="nosotros.html">Quiénes somos</a></li>
         <li><a href="privacidad.html">Política de privacidad</a></li>
-        <li><a href="terminos.html">Términos de uso</a></li>
+        <li><a href="terminos.html">Términos y condiciones</a></li>
       </ul></div>
       <div><h4>Aplicaciones</h4><ul>
         <li><a href="index.html">Inicio</a></li>
