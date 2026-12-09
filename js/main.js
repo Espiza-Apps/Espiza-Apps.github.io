@@ -14,13 +14,9 @@ const ICON = {
 };
 
 const PAGES = [
-  ['index.html','Inicio'],
-  ['descargar.html','Descargar']
-];
-const MORE = [
   ['nosotros.html','Nosotros'],
   ['contacto.html','Contacto'],
-  ['privacidad.html','Politica de Privacidad'],
+  ['privacidad.html','Política de privacidad'],
   ['terminos.html','Términos y condiciones']
 ];
 
@@ -39,17 +35,14 @@ function buildHeader(){
   if(!el) return;
   el.innerHTML = `
   <div class="topbar"><div class="wrap">
-<p>Bienvenido a ${CONFIG.nombre}. Apps para talleres de ventanas, puertas, vidrio y melamina.</p>    ${socialLinks()}
+    <p>Bienvenido a ${CONFIG.nombre}. Apps para talleres de ventanas, puertas, vidrio y melamina.</p>
+    ${socialLinks()}
   </div></div>
   <header class="header"><div class="wrap">
     <a class="brand" href="index.html"><img src="img/logo.png" alt="" onerror="this.remove()">Espiza <span>Aplicaciones</span></a>
     <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
     <nav class="nav" id="nav"><ul>
       ${PAGES.map(([f,t]) => `<li><a href="${f}"${act(f)}>${t}</a></li>`).join('')}
-      <li class="dd">
-        <button class="dd-btn" aria-expanded="false">Nosotros ▾</button>
-        <div class="dd-menu">${MORE.map(([f,t]) => `<a href="${f}"${act(f)}>${t}</a>`).join('')}</div>
-      </li>
     </ul></nav>
   </div></header>`;
 
@@ -58,12 +51,6 @@ function buildHeader(){
     const open = nav.classList.toggle('open');
     burger.setAttribute('aria-expanded', open);
   });
-  const dd = el.querySelector('.dd'), ddBtn = dd.querySelector('.dd-btn');
-  ddBtn.addEventListener('click', e => {
-    e.stopPropagation();
-    ddBtn.setAttribute('aria-expanded', dd.classList.toggle('open'));
-  });
-  document.addEventListener('click', e => { if(!dd.contains(e.target)){ dd.classList.remove('open'); ddBtn.setAttribute('aria-expanded','false'); } });
 }
 
 function buildFooter(){
