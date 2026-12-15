@@ -137,3 +137,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 }
 @media(max-width:340px){.hero-btns{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* Redes sociales: 4 enlaces */
+.social{flex-wrap:wrap;gap:10px 16px}
+.social a:nth-child(4) svg{fill:#ff0000}
