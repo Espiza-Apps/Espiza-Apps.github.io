@@ -5,7 +5,7 @@ const CONFIG = {
   facebook: 'https://www.facebook.com/',      // reemplaza con tu página
   instagram: ' https://www.instagram.com/vidriopro.app?cnvx=MXJpdjk5cDhoaHd0cg==&utm_source=ig_contact_invite',    // reemplaza con tu perfil
   tiktok: 'https://www.tiktok.com/@vidriopro.app?_r=1&_t=ZS-9CEqiNXPYbR',          // reemplaza con tu perfil
-  youtube: 'https://www.youtube.com/'         // reemplaza con tu canal
+  youtube: 'https://youtube.com/@vidriopro?si=b1MHLN6-jW8YewW_'         // reemplaza con tu canal
 };
 
 const ICON = {
