@@ -19,7 +19,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .social a{color:#cfd6e6;display:inline-flex;gap:6px;align-items:center}
 .social a:hover{color:#fff}
 .social svg{width:16px;height:16px;fill:currentColor}
-.social a:nth-child(1) svg{fill:#1877f2}
 
 /* Cabecera fija en todas las pantallas */
 #site-header{position:sticky;top:0;z-index:50}
@@ -139,4 +138,4 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 /* Redes sociales: 4 enlaces */
 .social{flex-wrap:wrap;gap:10px 16px}
-.social a:nth-child(4) svg{fill:#ff0000}
+.social a:nth-child(3) svg{fill:#ff0000}
